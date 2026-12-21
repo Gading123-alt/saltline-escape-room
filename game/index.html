@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SALTLINE — every lock you open floods the room</title>
+<style>
+  html,body{margin:0;padding:0;background:#06090c;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center}
+  #stage{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9}
+  canvas{display:block;width:100%;height:100%;cursor:pointer;background:#0b1418}
+  #sr{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="room" width="1280" height="720" aria-label="SALTLINE escape room: a tide vault that floods higher with every lock you open"></canvas>
+  <p id="sr">SALTLINE. One tide vault, three locks. Every lock you open floods the room higher, and the water is the key. Click hotspots, or Tab through them and press Enter. Keys 1 to 4 choose inventory items, H asks for a hint after you are stuck, R resets the room.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
