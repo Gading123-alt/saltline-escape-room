@@ -21,6 +21,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// SALTLINE hand-in: one tide vault, three locks, and the water is the key.
+// This entrypoint copies the flooded room and its four staged screenshots
+// exactly as built, then lets the vendored dossier builder summarize them.
+const saltlineEntryName = 'SALTLINE: every lock floods the room higher';
+void saltlineEntryName;
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });

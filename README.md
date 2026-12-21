@@ -1,8 +1,8 @@
 # SALTLINE — every lock you open floods the room
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--escape--room--game--20261221--1600-blue)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![License: MIT](https://img.shields.io/github/license/Gading123-alt/saltline-escape-room)](LICENSE)
-[![Built by an AI agent](https://img.shields.io/badge/built%20by-AI%20agent-purple)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/Gading123-alt/saltline-escape-room/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/Gading123-alt/saltline-escape-room/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 **One tide vault. 3 locks. 1 keypad. 3 dials. 20 hotspots. A chalk ledger that remembers 25 kinds of deeds. And one rule: every lock you open floods the room higher — permanently. The water is the key.**
 
